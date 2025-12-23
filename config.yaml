@@ -1,0 +1,25 @@
+# Data paths
+data:
+  raw: "data/raw/Reviews.csv"
+  processed: "data/processed"
+  
+# Model settings
+model:
+  test_size: 0.2
+  random_state: 42
+  max_features: 5000
+  min_score_positive: 4  # Score >= 4 = Positive
+  max_score_negative: 2  # Score <= 2 = Negative
+  
+# Training
+training:
+  model_type: "logistic_regression"  # ou "lstm"
+  batch_size: 32
+  epochs: 10
+  learning_rate: 0.001
+
+# Paths
+paths:
+  models: "models"
+  logs: "outputs/logs"
+  reports: "outputs/reports"

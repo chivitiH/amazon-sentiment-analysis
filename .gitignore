@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# Data
+data/raw/*.csv
+data/raw/*.sqlite
+data/raw/*.txt
+data/raw/*.Zone.Identifier
+data/processed/*.pkl
+data/processed/*.csv
+
+# Models
+models/*.h5
+models/*.pkl
+models/*.joblib
+
+# Outputs
+outputs/logs/*.log
+outputs/reports/*.html
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
